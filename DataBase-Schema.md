@@ -43,7 +43,7 @@
 | `created_at`      |    date       |   not null      |
 | `updated_at`      |    date       |    not null     |
 
-* `band_id` references bands
+* `band_id` references `bands`
 * index on `band_id`
 * index on `song_name`
 
@@ -60,8 +60,8 @@
 | `updated_at`      |    date       |    not null     |
 
 
-* `user_id` references users
-* `song_id` references songs
+* `user_id` references `users`
+* `song_id` references `songs`
 * index on `[:song_id, :user_id], unique: true`
 
 ## `follows`
@@ -75,6 +75,6 @@
 | `updated_at`      |    date       |    not null     |
 
 
-* `user_id` references users
-* `band_id` references bands
+* `user_id` references `users`
+* `band_id` references `bands`
 * index on `[:band_id, :user_id], unique: true`
