@@ -94,6 +94,6 @@
         loading: always
     }
     errors: {
-        none: yet
+        none: :yet
     }
 }
