@@ -49,26 +49,30 @@
 
 
 
-## `usersongs`
+## `purchased`
 
 | column name       | data type   | details |
 |--------------------|------------|--------|
 | `id`        | int       | not null, primary key |
 |`user_id`    | int     | not null, indexed, foreign key|
 |`song_id`    | int    | not null, indexed, foreign key|
+| `created_at`      |    date       |   not null      |
+| `updated_at`      |    date       |    not null     |
 
 
 * `user_id` references users
 * `song_id` references songs
 * index on `[:song_id, :user_id], unique: true`
 
-## `bandusers`
+## `follows`
 
 | column name       | data type   | details |
 |--------------------|------------|--------|
 | `id`        | int       | not null, primary key |
 |`user_id`    | int     | not null, indexed, foreign key|
 |`band_id`    | int    | not null, indexed, foreign key|
+| `created_at`      |    date       |   not null      |
+| `updated_at`      |    date       |    not null     |
 
 
 * `user_id` references users
