@@ -43,6 +43,34 @@
 | `created_at`      |    date       |   not null      |
 | `updated_at`      |    date       |    not null     |
 
-* index on `song_name`
-* index on `band_id`
 * `band_id` references bands
+* index on `band_id`
+* index on `song_name`
+
+
+
+## `usersongs`
+
+| column name       | data type   | details |
+|--------------------|------------|--------|
+| `id`        | int       | not null, primary key |
+|`user_id`    | int     | not null, indexed, foreign key|
+|`song_id`    | int    | not null, indexed, foreign key|
+
+
+* `user_id` references users
+* `song_id` references songs
+* index on `[:song_id, :user_id], unique: true`
+
+## `bandusers`
+
+| column name       | data type   | details |
+|--------------------|------------|--------|
+| `id`        | int       | not null, primary key |
+|`user_id`    | int     | not null, indexed, foreign key|
+|`band_id`    | int    | not null, indexed, foreign key|
+
+
+* `user_id` references users
+* `band_id` references bands
+* index on `[:band_id, :user_id], unique: true`
