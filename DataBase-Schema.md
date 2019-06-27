@@ -13,6 +13,7 @@
 | `updated_at`      |    date       |    not null     |
 
 * index on `username, unique: true`
+* index on `email`
 * index on `session_token, unique: true`
 
 
@@ -21,20 +22,20 @@
 | column name     | data type | details |
 |-----------------|-----------|---------|
 | `id`              |     int      |   not null, primary key      |
-| `band_name`     |      str     |        not null, indexed, unique |
+| `band_name`     |      str     |        not null, indexed |
 |  `date_formed`   |    date    |         |
 | `image`         |     asset   |           |
 | `created_at`      |    date       |   not null      |
 | `updated_at`      |    date       |    not null     |
 
-* index on `band_name, unique: true`
+* index on `band_name`
 
 ## `songs`
 
 | column name     | data type | details |
 |-----------------|------------|---------|
 | `id`             | int       | not null, primary key |
-| `song_name`     |      str     |        not null, indexed, unique |
+| `song_name`     |      str     |        not null, indexed |
 |  `date_recorded`   |    date    |         |
 | `album_name`       |     str     |        |
 | `album_art`        | asset       |      |
@@ -42,3 +43,6 @@
 | `created_at`      |    date       |   not null      |
 | `updated_at`      |    date       |    not null     |
 
+* index on `song_name`
+* index on `band_id`
+* `band_id` references bands
