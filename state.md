@@ -1,3 +1,4 @@
+``` 
 {
     entities: {
         artists: {
@@ -29,7 +30,6 @@
                 name: Hold your Ham,
                 artistId: 2,
                 albumArt: British.food
-                
             }
             2: { 
                 id: 2,
@@ -84,8 +84,6 @@
                 artistId: 3
             }
         }
-
-
     }
     session: {
         id: randomSecure
