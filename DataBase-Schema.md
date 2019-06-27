@@ -17,18 +17,18 @@
 * index on `session_token, unique: true`
 
 
-## `bands`
+## `artists`
 
 | column name     | data type | details |
 |-----------------|-----------|---------|
 | `id`              |     int      |   not null, primary key      |
-| `band_name`     |      str     |        not null, indexed |
+| `artist_name`     |      str     |        not null, indexed |
 |  `date_formed`   |    date    |         |
 | `image`         |     asset   |           |
 | `created_at`      |    date       |   not null      |
 | `updated_at`      |    date       |    not null     |
 
-* index on `band_name`
+* index on `artist_name`
 
 ## `songs`
 
@@ -39,12 +39,12 @@
 |  `date_recorded`   |    date    |         |
 | `album_name`       |     str     |        |
 | `album_art`        | asset       |      |
-| `band_id`        | int        | not null, indexed, foreign key
+| `artist_id`        | int        | not null, indexed, foreign key
 | `created_at`      |    date       |   not null      |
 | `updated_at`      |    date       |    not null     |
 
-* `band_id` references `bands`
-* index on `band_id`
+* `artist_id` references `artists`
+* index on `artist_id`
 * index on `song_name`
 
 
@@ -70,11 +70,11 @@
 |--------------------|------------|--------|
 | `id`        | int       | not null, primary key |
 |`user_id`    | int     | not null, indexed, foreign key|
-|`band_id`    | int    | not null, indexed, foreign key|
+|`artist_id`    | int    | not null, indexed, foreign key|
 | `created_at`      |    date       |   not null      |
 | `updated_at`      |    date       |    not null     |
 
 
 * `user_id` references `users`
-* `band_id` references `bands`
-* index on `[:band_id, :user_id], unique: true`
+* `artist_id` references `artists`
+* index on `[:artist_id, :user_id], unique: true`
