@@ -1,6 +1,6 @@
 {
     entities: {
-        bands: {
+        artists: {
             1: {
                 id: 1,
                 name: Pink Floyd,
@@ -27,44 +27,44 @@
             1: {
                 id: 1,
                 name: Hold your Ham,
-                bandId: 2,
+                artistId: 2,
                 albumArt: British.food
                 
             }
             2: { 
                 id: 2,
                 name: Scrambled Eggs,
-                bandId: 2,
+                artistdId: 2,
                 albumArt: SadPaul.png
             }
             3: {
                 id: 3,
                 name: Halp,
-                bandId: 2,
+                artistId: 2,
                 albumArt: iNeed.somebody
             }
             4: {
                 id: 4,
                 name: Norwegian Wood,
-                bandId: 3,
+                artistId: 3,
                 albumArt: 4ᵗʰtime.around
             }
             5: {
                 id: 5, 
                 name: Dark Side of the Moon,
-                bandId: 1,
+                artistId: 1,
                 albumArt: Emerald.city
             }
             6: {
                 id: 6, 
                 name: Dark Side of the Moon,
-                bandId: 1,
+                artistId: 1,
                 albumArt: yourLittleDog.2
             }
             7: {
                 id: 7, 
                 name: Dark Side of the Moon,
-                bandId: 1,
+                artistId: 1,
                 albumArt: manBehindthe.curtain
             }
         }
@@ -81,7 +81,7 @@
         follows: {
             1: {
                 id: 1,
-                bandId: 3
+                artistId: 3
             }
         }
 
