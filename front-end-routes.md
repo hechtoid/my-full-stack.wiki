@@ -25,5 +25,6 @@
 * /songs/:songId
   * songPlayer
   * songInfo
-
+* /songs/new
+  * songUpload
 
