@@ -21,7 +21,6 @@
 * /artists/:artistId
   * artistShow
     * songIndex
-      * songPlayer
 * /songs/:songId
   * songPlayer
   * songInfo
