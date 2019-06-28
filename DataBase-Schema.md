@@ -25,7 +25,7 @@
 | `id`              |     int      |   not null, primary key      |
 | `artist_name`     |      str     |        not null, indexed |
 |  `date_formed`   |    date    |         |
-| `image`         |     asset   |           |
+| `artist_image`         |     asset   |           |
 | `created_at`      |    date       |   not null      |
 | `updated_at`      |    date       |    not null     |
 
