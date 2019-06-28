@@ -7,6 +7,7 @@
 | `email`           |    email       |  not null      |
 | `real_name`       |    str         |  not null    |
 | `birth_date`       |   date        |  not null       |
+| `artist`        |      bool        |  not null, default: `false`
 | `password_digest` |    str       |    not null     |
 | `session_token`   |    str       |   not null, indexed, unique   |
 | `created_at`      |    date       |   not null      |
