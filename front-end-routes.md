@@ -27,4 +27,6 @@
   * songInfo
 * /songs/new
   * songUpload
+* /search/:queryString
+  * songIndex
 
