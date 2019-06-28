@@ -49,7 +49,7 @@
 
 
 
-## `purchased`
+## `purchases`
 
 | column name       | data type   | details |
 |--------------------|------------|--------|
