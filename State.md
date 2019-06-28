@@ -87,6 +87,7 @@
     }
     session: {
         id: randomSecure
+        artist: false
     }
     ui: {
         loading: always
