@@ -13,3 +13,6 @@
 * `GET /api/artists/:id` artist's page
 ### songs
 * `GET /api/songs/:id` song page
+* `POST /api/songs
+### search
+* `GET /api/search/:pattern` match artist or song by pattern
