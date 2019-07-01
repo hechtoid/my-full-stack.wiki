@@ -1,0 +1,8 @@
+### 1. heroku (one)
+### 2. accounts for users and guest (two)
+### 3. artists browse (two)
+### 4. songs play (two)
+### 5. search finds (two)
+### 6. songs stay (three)
+### 7. songs link (one)
+### 8. artists link (one)
