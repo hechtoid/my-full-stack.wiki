@@ -1,4 +1,4 @@
-``` 
+```javascript
 {
     entities: {
         artists: {
@@ -96,3 +96,4 @@
         none: :yet
     }
 }
+```
