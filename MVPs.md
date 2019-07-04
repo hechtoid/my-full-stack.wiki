@@ -1,3 +1,6 @@
+Nurd Camp is my clone of the artist-first site bandcamp, with a name inspired by my a/A experience.
+Users can browse musicians, listen to their work, and even upload their own music, as well as track artists and songs.
+
 ### 1. heroku (half day)
  &nbsp;&nbsp;  ✅ DEPLOY to the free hosting platform
 ### 2. accounts for users, artists and guest (two day)
