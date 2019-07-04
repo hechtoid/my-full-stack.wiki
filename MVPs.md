@@ -1,23 +1,23 @@
-### 1. heroku (half)
-  * DEPLOY
-### 2. accounts for users, artists and guest (two)
-  * sign up/in/out
-  * guest for show
+### 1. heroku (half day)
+ &nbsp;&nbsp;  ✅ DEPLOY to the free hosting platform
+### 2. accounts for users, artists and guest (two day)
+  * Users are able to sign up/in/out
+  * Automatic Guest account sign-in to demonstrate site features
   * `redirect unless logged in`
-### 3. artists browse (two)
-  * show all artists
-  * show one artist
-### 4. songs play (two)
-  * `<audio>`
-### 5. search finds (two)
-  * by artist
-  * by title
-### 6. songs stay (two)
+### 3. artists browse (two day)
+  * index page to show all artists
+  * individual page to show one artist, biographical details, art, and of course their music.
+### 4. songs play (two day)
+  * song show page with album art and streaming audio
+### 5. search finds (two day)
+  * search by artist displays lists of musicians matching terms
+  * search by title displays lists of songs matching terms
+### 6. songs stay (two day)
   * user accounts can upgrade to artist
   * artist accounts can upload to site
-### 7. songs link (one)
+### 7. songs link (one day)
   * 'purchased' songs will persist to an account
-### 8. artists link (one)
+### 8. artists link (one day)
   * 'followed' artists will persist to an account
-### 9. prod readme (half)
+### 9. prod readme (half day) 
   * GitHub beautify 
