@@ -4,7 +4,7 @@
 |-----------------|-----------|---------|
 | `id`              |   int        |  not null, primary key       |
 | `username`        |    str       |   not null, indexed, unique      |
-| `email`           |    email       |       |
+| `email`           |    email       |   indexed    |
 | `real_name`       |    str         |     |
 | `birth_date`       |   date        |        |
 | `artist`        |      bool        |  not null, default: `false`
