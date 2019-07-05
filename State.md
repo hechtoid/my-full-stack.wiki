@@ -86,7 +86,7 @@
         }
     }
     session: {
-        currentUser: randomSecure
+        currentUser: randomSecure,
         artist: false
     }
     ui: {
