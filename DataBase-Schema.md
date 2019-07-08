@@ -28,10 +28,13 @@
 | `artist_name`     |      str     |        not null, indexed |
 |  `date_formed`   |    date    |         |
 | `artist_image`         |     asset   |           |
+| `about`             |      text               |
+| `album_id`         | int            | foreign key |
 | `created_at`      |    date       |   not null      |
 | `updated_at`      |    date       |    not null     |
 
 * index on `artist_name`
+* `album_id` references the album
 
 ## `songs`
 
