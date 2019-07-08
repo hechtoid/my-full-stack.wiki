@@ -5,8 +5,10 @@
 | `id`              |   int        |  not null, primary key       |
 | `username`        |    str       |   not null, indexed, unique      |
 | `email`           |    email       |   indexed    |
-| `real_name`       |    str         |     |
-| `birth_date`       |   date        |        |
+| `name`            |    str         |     |
+| `location`            |    str         |     |
+| `url`            |    str         |     |
+| `about`            |    text         |     |
 | `artist`        |      bool        |  not null, default: `false`
 | `password_digest` |    str       |    not null     |
 | `session_token`   |    str       |   not null, indexed, unique   |
