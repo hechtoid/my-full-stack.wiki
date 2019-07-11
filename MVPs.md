@@ -4,12 +4,12 @@ Users can browse musicians, listen to their work, and even upload their own musi
 ### 1. heroku (half day)
  &nbsp;&nbsp;  ✅ DEPLOY to the free hosting platform
 ### 2. accounts for users, artists and guest (two day)
-  * Users are able to sign up/in/out
-  * Automatic Guest account sign-in to demonstrate site features
-  * `redirect unless logged in`
+  ✅ Users are able to sign up/in/out
+  ✅ Automatic Guest account sign-in to demonstrate site features
+  ✅ `redirect unless logged in`
 ### 3. artists browse (two day)
-  * index page to show all artists
-  * individual page to show one artist, biographical details, art, and of course their music.
+  ✅ index page to show all artists
+  ✅ individual page to show one artist, biographical details, art, and of course their music.
 ### 4. songs play (two day)
   * song show page with album art and streaming audio
 ### 5. search finds (two day)
