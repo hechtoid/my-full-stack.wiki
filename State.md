@@ -1,4 +1,57 @@
 ```javascript
+
+presentable_state
+
+{
+    entities: {​​
+        artists: {
+​​​            1: {​​​​
+                id: 1
+                artist_name: "Pink Floyd"
+                about: "trippy"
+                ​​​​artist_image: "pinkfloyd.jpg"
+                date_formed: 1965
+            }
+            2: {
+​​​​                id: 2
+                ​​​​artist_name: "Flaming Lips"
+                artist_image: "flaminglips.jpg"
+​​​​                ​​​}
+            3: { id: 3, artist_name: "Vitamin String Quartet", artist_image: "vsq.jpg" }
+            ​​​4: { id: 4, artist_name: "Easy Star All-Stars", artist_image: "easystar.jpg" }
+        }
+        songs: {
+        ​​​    1: {        ​​​​
+                id: 1
+                title: "Speak to Me"
+                album_name: "Dark Side of the Moon"
+            2: { id: 2, title: "Breathe", album_name: "Dark Side of the Moon" }
+            3: { id: 3, title: "On The Run", album_name: "Dark Side of the Moon" }
+            4: { id: 4, title: "Time", album_name: "Dark Side of the Moon" }
+            5: { id: 5, title: "The Great Gig In The Sky", album_name: "Dark Side of the Moon" }
+            6: { id: 6, title: "Money", album_name: "Dark Side of the Moon" }
+            7: { id: 7, title: "Us And Them", album_name: "Dark Side of the Moon" }
+            8: { id: 8, title: "Any Colour You Like", album_name: "Dark Side of the Moon" }
+            9: { id: 9, title: "Brain Damage", album_name: "Dark Side of the Moon" }
+           10: { id: 10, title: "Eclipse", album_name: "Dark Side of the Moon" }
+            ​​​}
+        }
+​    }
+    errors: {
+        session: []
+​​​    }
+​
+    session: {​​
+        currentUser: 1
+    }
+}
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+theoretical_state
+
 {
     entities: {
         artists: {
