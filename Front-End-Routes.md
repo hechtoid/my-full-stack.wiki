@@ -9,13 +9,15 @@
 
 * /       
    * home      
-   `logged_in?`
+   `signed_in?`
   * purchases
   * follows
 * /signin
   * newSess
 * /signup
   * newUser
+* /albums
+  * oneAlbum
 * /artists
   * artistIndex
 * /artists/:artistId
