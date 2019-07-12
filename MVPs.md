@@ -11,7 +11,7 @@ Users can browse musicians, listen to their work, and even upload their own musi
   ✅ index page to show all artists      
   ✅ individual page to show one artist, biographical details, art, and of course their music.      
 ### 4. songs play (two day)
-  * song show page with album art and streaming audio
+  ✅ song show page with album art and streaming audio
 ### 5. search finds (two day)
   * search by artist displays lists of musicians matching terms
   * search by title displays lists of songs matching terms
