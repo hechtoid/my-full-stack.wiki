@@ -3,7 +3,7 @@ Users can browse musicians, listen to their work, and even upload their own musi
 
 ### 1. heroku (half day) 
 ✅ DEPLOY to the free hosting platform       
-✅`0,30 * * * * curl nurdcamp.herokuapp.com`
+&nbsp; &nbsp; ✅`0,30 * * * * curl nurdcamp.herokuapp.com`
 
 ### 2. accounts for users, artists and guest (two day)
   ✅ Users are able to sign up/in/out      
